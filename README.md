@@ -3,6 +3,9 @@
 
 A chatbot that answers student questions **only from uploaded university PDFs**, cites the file and page it used, and says so when the answer isn't in the documents.
 
+<img width="948" height="434" alt="image" src="https://github.com/user-attachments/assets/f7b9235d-89f9-4aa9-834c-e0dc48439193" />
+
+
 ## Features
 - PDF upload, text extraction and chunking
 - Semantic search with Sentence Transformers + ChromaDB
